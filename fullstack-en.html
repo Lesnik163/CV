@@ -377,6 +377,8 @@
       line-height: 1.5;
     }
 
+    .project-tags { margin-top: 12px; }
+
     .course {
       padding: 12px 0;
       border-top: 1px solid var(--line);
@@ -554,7 +556,7 @@
                 <span>Material UI v5</span><span>Tailwind CSS</span><span>Styled Components</span><span>Emotion</span>
                 <span>React Hook Form</span><span>Yup</span><span>Valibot</span><span>Storybook</span>
                 <span>Leaflet</span><span>HTML5</span><span>CSS3</span><span>Figma</span>
-                <span>GraphQL</span><span>Zod</span><span>shadcn/ui</span>
+                <span>GraphQL</span><span>graphql-ws</span><span>Zod</span><span>shadcn/ui</span>
               </div>
             </div>
 
@@ -564,7 +566,7 @@
                 <span>Python</span><span>Node.js</span><span>Express.js</span><span>Koa</span><span>Node-RED</span>
                 <span>REST API</span><span>Axios</span><span>Swagger</span><span>Postman</span>
                 <span>PostgreSQL</span><span>MSSQL</span><span>Prisma</span><span>Redis</span>
-                <span>FastAPI</span><span>Strawberry</span><span>SQLAlchemy</span>
+                <span>FastAPI</span><span>Strawberry</span><span>WebSocket</span><span>SQLAlchemy</span>
                 <span>Alembic</span><span>Pydantic</span><span>RAGFlow</span>
               </div>
             </div>
@@ -595,7 +597,15 @@
               <b>Natalie</b>
               <span>personal project · beauty studio website</span>
             </div>
-            <p class="project-note">Python GraphQL API on FastAPI and Strawberry, SQLAlchemy models, Alembic migrations, sessions and chats. Next.js frontend: graphql-request, forms with React Hook Form and Zod, UI on shadcn/ui.</p>
+            <p class="project-note"><b>Independently stood up the Python backend and the Next.js frontend.</b> Procedure catalog, registration and sessions, and a client chat with an admin. New messages and read receipts go out as GraphQL subscriptions over WebSocket, and only after the PostgreSQL commit. Typing is its own subscription. The interface is split by role: a client sees the catalog and their own chat, an admin runs the chats, creates, edits and deletes procedures, and renames clients.</p>
+            <div class="tags project-tags">
+              <span>Python</span><span>TypeScript</span><span>FastAPI</span><span>Strawberry</span>
+              <span>GraphQL</span><span>WebSocket</span><span>graphql-ws</span><span>SQLAlchemy</span>
+              <span>Alembic</span><span>asyncpg</span><span>Pydantic</span><span>PostgreSQL</span>
+              <span>Next.js</span><span>React</span><span>graphql-request</span><span>React Hook Form</span>
+              <span>Zod</span><span>Tailwind CSS</span><span>shadcn/ui</span><span>pytest</span>
+              <span>Ruff</span><span>Docker</span>
+            </div>
           </section>
 
           <section class="panel">
