@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fullstack-разработчик — резюме</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap"
+    rel="stylesheet">
   <style>
     :root {
       --bg: #100e0c;
@@ -22,9 +25,13 @@
       --chip: rgba(27, 23, 20, 0.06);
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       margin: 0;
@@ -200,7 +207,9 @@
       font-size: 17px;
     }
 
-    .about p:last-child { margin-bottom: 0; }
+    .about p:last-child {
+      margin-bottom: 0;
+    }
 
     .stack {
       color: var(--copper-deep);
@@ -342,9 +351,13 @@
       border: 1px solid rgba(255, 255, 255, 0.72);
     }
 
-    .group { margin-bottom: 16px; }
+    .group {
+      margin-bottom: 16px;
+    }
 
-    .group:last-child { margin-bottom: 0; }
+    .group:last-child {
+      margin-bottom: 0;
+    }
 
     .group h3 {
       margin: 0 0 8px;
@@ -377,14 +390,73 @@
       line-height: 1.5;
     }
 
-    .project-tags { margin-top: 12px; }
+    .project-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px 10px;
+    }
+
+    .project-head b {
+      display: inline;
+    }
+
+    .course .project-vpn {
+      display: inline-block;
+      margin-top: 0;
+      padding: 4px 8px;
+      border-radius: 999px;
+      color: var(--copper-deep);
+      background: rgba(196, 98, 58, 0.12);
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .project-points {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: #3a342e;
+      font-size: 13px;
+      line-height: 1.48;
+    }
+
+    .project-points li {
+      margin-bottom: 7px;
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    .project-links a {
+      padding: 6px 9px;
+      border-radius: 999px;
+      color: var(--copper-deep);
+      background: rgba(196, 98, 58, 0.1);
+      font-size: 11.5px;
+      font-weight: 800;
+      line-height: 1.25;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .project-tags {
+      margin-top: 12px;
+    }
 
     .course {
       padding: 12px 0;
       border-top: 1px solid var(--line);
     }
 
-    .course:first-of-type { border-top: 0; padding-top: 0; }
+    .course:first-of-type {
+      border-top: 0;
+      padding-top: 0;
+    }
 
     .course b {
       display: block;
@@ -400,9 +472,14 @@
     }
 
     @media (max-width: 900px) {
-      body { padding: 18px 12px 36px; }
+      body {
+        padding: 18px 12px 36px;
+      }
 
-      .sheet { border-radius: 24px; padding: 12px; }
+      .sheet {
+        border-radius: 24px;
+        padding: 12px;
+      }
 
       .hero {
         grid-template-columns: auto minmax(0, 1fr);
@@ -420,15 +497,26 @@
           0 12px 24px rgba(0, 0, 0, 0.32);
       }
 
-      .contacts { grid-column: 1 / -1; }
+      .contacts {
+        grid-column: 1 / -1;
+      }
 
-      .content { padding: 28px 12px 16px; }
+      .content {
+        padding: 28px 12px 16px;
+      }
 
-      .layout { grid-template-columns: 1fr; gap: 28px; }
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
 
-      .side { position: static; }
+      .side {
+        position: static;
+      }
 
-      .period { font-size: 13px; }
+      .period {
+        font-size: 13px;
+      }
     }
 
     @media print {
@@ -437,7 +525,9 @@
         padding: 0;
       }
 
-      body::before { display: none; }
+      body::before {
+        display: none;
+      }
 
       .sheet {
         box-shadow: none;
@@ -445,15 +535,23 @@
         border-radius: 0;
       }
 
-      .side { position: static; }
+      .side {
+        position: static;
+      }
 
-      .hero, .job, .panel, .stats li, .contact {
+      .hero,
+      .job,
+      .panel,
+      .stats li,
+      .contact,
+      .project-vpn {
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
     }
   </style>
 </head>
+
 <body>
   <main class="sheet">
     <header class="hero">
@@ -488,10 +586,14 @@
     <div class="content">
       <section class="about">
         <h2 class="section-title"><span>01</span> О себе</h2>
-        <p>Fullstack-разработчик с коммерческим опытом более 4 лет. Специализируюсь на создании сложных корпоративных интерфейсов и проектировании серверной логики.</p>
+        <p>Fullstack-разработчик с коммерческим опытом более 4 лет. Специализируюсь на создании сложных корпоративных
+          интерфейсов и проектировании серверной логики.</p>
         <p><span class="stack">Стек:</span> React 18, Next.js 14, TypeScript, Node.js, Python, PostgreSQL.</p>
-        <p><span class="stack">Козырь:</span> встроил уже развёрнутый RAGFlow в продукт — прокси на бэкенде и UI на фронте — и настраивал полный цикл CI/CD и сервер (Docker, Ubuntu, Nginx).</p>
-        <p>Умею брать на себя ответственность за продукт целиком — от проектирования схемы базы данных до реализации сложного UI с виртуализацией таблиц и Kanban-досками. Ищу долгосрочный проект, где смогу применять системный подход и современные инженерные практики.</p>
+        <p><span class="stack">Козырь:</span> встроил уже развёрнутый RAGFlow в продукт — прокси на бэкенде и UI на
+          фронте — и настраивал полный цикл CI/CD и сервер (Docker, Ubuntu, Nginx).</p>
+        <p>Умею брать на себя ответственность за продукт целиком — от проектирования схемы базы данных до реализации
+          сложного UI с виртуализацией таблиц и Kanban-досками. Ищу долгосрочный проект, где смогу применять системный
+          подход и современные инженерные практики.</p>
       </section>
 
       <div class="layout">
@@ -507,16 +609,34 @@
               <p class="tenure">1 год</p>
             </div>
             <p class="period">ноябрь 2025 — настоящее время · Москва · Middle</p>
-            <p class="job-lead">Разработка и архитектура корпоративного ITSM веб-приложения Aura на Next.js 14. Продукт включает управление инцидентами, активами, картами локаций и AI-ассистентом.</p>
+            <p class="job-lead">Разрабатывал и проектировал корпоративное ITSM-приложение Aura на Next.js 14: инциденты,
+              активы, карты локаций и AI-ассистент.</p>
             <ul>
-              <li><b>Фронтенд-архитектура.</b> Построил SPA на Next.js 14 с TypeScript, Redux Toolkit (RTK Query) и композицией Material UI + Tailwind CSS. Внедрил модульную структуру, ESLint, Prettier и pre-commit хуки Husky.</li>
-              <li><b>Модули.</b> Полный цикл работы с заявками: списки, карточки, превью, Kanban-доски, каталоги услуг и систем, «Мои обращения», формы на React Hook Form + Yup/Valibot. Для больших данных — MUI X Data Grid Premium с виртуализацией, таблицы на тысячи строк.</li>
-              <li><b>Гео-сервисы.</b> Интерактивная карта на Leaflet: объекты предприятия, инциденты и алерты, поиск и фильтрация по статусу (с отказами / без).</li>
-              <li><b>API и инфраструктура.</b> REST API-слой на Node-RED, интеграция с фронтендом через Axios. Кеш частых запросов в Redis (Docker), меньше нагрузка на основную БД.</li>
-              <li><b>Базы данных.</b> Схема PostgreSQL, таблицы, B-Tree и уникальные индексы под CRUD. База в Docker. Сложные запросы MSSQL, рефакторинг представлений (Views) и индексация.</li>
-              <li><b>AI.</b> Подключил RAGFlow к приложению: виджет чата и UI подсказки оператору в карточке заявки. Ответ идёт через бэкенд потоком, рядом источники из базы знаний.</li>
-              <li><b>CI/CD и сервер.</b> Инфраструктура на Ubuntu: Nginx, Docker, GitLab Runner, деплой через GitLab CI/CD. Миграция на схему Nginx (фронт) → 4 Docker-контейнера (бэк) → Nginx (бэк) → Node-RED в Docker.</li>
-              <li><b>Статусная модель первой линии.</b> От схемы в PostgreSQL и API на Node-RED до интерфейса портала. Статусы инженеров, графики смен 2/2 и 5/2, квоты «Ауры» и «Автофака», автораспределение заявок в Assyst по FIFO и нагрузке с учётом SLA, журналы изменений, права администратора и супер-администратора. Базу, бэкенд и фронтенд вёл целиком.</li>
+              <li><b>Фронтенд-архитектура.</b> Собрал SPA на Next.js 14 с TypeScript, Redux Toolkit (RTK Query) и
+                Material UI вместе с Tailwind CSS. Разложил код по модулям и подключил ESLint, Prettier и pre-commit
+                хуки Husky.</li>
+              <li><b>Модули.</b> Сделал полный цикл заявок: списки, карточки, превью, Kanban-доски, каталоги услуг и
+                систем, «Мои обращения» и формы на React Hook Form с Yup и Valibot. Для больших таблиц подключил MUI X
+                Data Grid Premium с виртуализацией.</li>
+              <li><b>Гео-сервисы.</b> Собрал интерактивную карту на Leaflet: объекты предприятия, инциденты и алерты,
+                поиск и фильтр по статусу.</li>
+              <li><b>API и инфраструктура.</b> Сделал REST API на Node-RED и подключил его к фронтенду через Axios.
+                Частые запросы закешировал в Redis в Docker и снизил нагрузку на основную базу.</li>
+              <li><b>Ускорение эндпоинтов.</b> Для списка активов из примерно 123 000 записей сразу показывал первые 8
+                карточек, а поисковый индекс по всему каталогу собирал в Web Worker. Страница открывалась сразу, фильтр
+                и поиск потом возвращали только id, и по ним я доставал строки. Ответ сократил с 9 с до 200–300 мс. Для
+                списка открытых обращений, около 120 000 записей, прогрел кеш на бэкенде и сократил ответ с 12 с до 1 с.
+                Кеш обновлял каждые 20 с, чтобы обращения оставались свежими. Переписал старую SQL-вью: очистку
+                RichRemarks у 998 инцидентов вынес из вью на бэкенд и ускорил запрос с 12 с до 1 000 мс.</li>
+              <li><b>Базы данных.</b> Спроектировал схему PostgreSQL, таблицы и индексы под CRUD и поднял базу в Docker.
+                Писал сложные запросы MSSQL, переписывал представления и добавлял индексы.</li>
+              <li><b>AI.</b> Подключил RAGFlow: виджет чата и подсказки оператору в карточке заявки. Ответ шёл через
+                бэкенд потоком, рядом показывал источники из базы знаний.</li>
+              <li><b>CI/CD и сервер.</b> Поднял инфраструктуру на Ubuntu: Nginx, Docker, GitLab Runner и деплой через
+                GitLab CI/CD. Перевёл прод на схему Nginx, контейнеры бэкенда, снова Nginx и Node-RED в Docker.</li>
+              <li><b>Статусная модель первой линии.</b> Сделал её от схемы PostgreSQL и API на Node-RED до интерфейса
+                портала: статусы инженеров, смены 2/2 и 5/2, квоты, автораспределение заявок в Assyst, журналы изменений
+                и права администратора. Базу, бэкенд и фронтенд вёл сам.</li>
             </ul>
           </article>
 
@@ -529,24 +649,74 @@
               <p class="tenure">3 года 6 мес.</p>
             </div>
             <p class="period">июнь 2022 — ноябрь 2025 · Москва · Middle</p>
-            <p class="job-lead">Личный кабинет поставщика — высоконагруженное мультисервисное приложение с ролями «Поставщик» и «Модератор» (реклама, акции, договоры, склады, авторизация), библиотека Admin UI-KIT и приложение Scopes: таблицы, фильтры, поиск, Redux и URL.</p>
+            <p class="job-lead">Делал личный кабинет поставщика: роли «Поставщик» и «Модератор», реклама, акции,
+              договоры, склады и авторизация. Отдельно вёл библиотеку Admin UI-KIT и приложение Scopes с таблицами,
+              фильтрами, поиском, Redux и состоянием в URL.</p>
             <ul>
-              <li>Вёрстка лендингов и интерфейсов по макетам в Figma.</li>
-              <li>Разработка, оптимизация и сопровождение компонентов на React.</li>
-              <li>Интеграция с BFF и сервером по REST API, создание контрактов.</li>
-              <li>Redux: reducers, slices, selectors, Redux Toolkit, Redux Query.</li>
-              <li>Маршрутизация React Router Dom, миграция 5 → 6.</li>
-              <li>Валидация форм через React Hook Form, сложные UI-структуры, в том числе древовидные и Google Captcha.</li>
-              <li>Окружение: Webpack, Vite, ESLint. GitLab CI/CD, Docker, GitLab.</li>
-              <li>Миграция тестов с Cypress на Playwright, unit-тесты Jest.</li>
-              <li>Документация в Confluence, код-ревью, Agile (Scrum, Kanban), публикация UI-компонентов в Storybook.</li>
+              <li>Верстал лендинги и интерфейсы по макетам в Figma.</li>
+              <li>Разрабатывал, оптимизировал и сопровождал компоненты на React.</li>
+              <li>Подключал BFF и сервер по REST API и составлял контракты.</li>
+              <li>Вёл состояние в Redux: reducers, slices, selectors, Redux Toolkit и Redux Query.</li>
+              <li>Настроил маршрутизацию на React Router и перевёл проект с 5-й версии на 6-ю.</li>
+              <li>Сделал валидацию форм на React Hook Form, включая деревья и Google Captcha.</li>
+              <li>Собрал окружение на Webpack и Vite, подключил ESLint, GitLab CI/CD и Docker.</li>
+              <li>Перевёл тесты с Cypress на Playwright и писал unit-тесты на Jest.</li>
+              <li>Вёл документацию в Confluence, участвовал в код-ревью и Agile, публиковал компоненты в Storybook.</li>
             </ul>
           </article>
+          <section class="panel">
+            <h2 class="section-title"><span>03</span> Личный проект</h2>
+            <div class="course">
+              <div class="project-head">
+                <b>Natalie</b>
+                <span class="project-vpn">Из России вход в приложение — через VPN</span>
+              </div>
+              <span>полноценный сервис записи для частного бьюти-мастера</span>
+            </div>
+            <div class="project-links">
+              <a href="https://natalie-front.vercel.app/" target="_blank" rel="noopener noreferrer">Live · Vercel ↗</a>
+              <a href="https://gitlab.com/airvaffe/natalie-front" target="_blank" rel="noopener noreferrer">GitLab ·
+                frontend ↗</a>
+              <a href="https://gitlab.com/airvaffeforce/natalie_back" target="_blank" rel="noopener noreferrer">GitLab ·
+                backend ↗</a>
+            </div>
+            <p class="project-note"><b>Самостоятельно спроектировал, разработал и развернул продукт целиком:</b>
+              frontend на Next.js 16 / React 19 — в Vercel, Python-бэкенд и PostgreSQL — в Railway. Настроил
+              Docker-сборки, GitLab CI/CD, SAST и продакшен-связь HTTP, SSE и WebSocket между двумя облаками.</p>
+            <ul class="project-points">
+              <li><b>Роли и доступ.</b> Регистрация, вход и HttpOnly-сессии; отдельные маршруты и возможности клиента и
+                администратора. Клиент просматривает каталог, записывается и управляет своими записями; мастер управляет
+                процедурами, календарём, заявками и чатами.</li>
+              <li><b>Онлайн-запись.</b> Расчёт свободных слотов с учётом длительности процедуры, рабочего дня,
+                блокировок и занятых интервалов. Клиент создаёт и отменяет заявки; администратор подтверждает, отклоняет
+                и отменяет их. Цена, название и длительность сохраняются снимком.</li>
+              <li><b>Календарь мастера.</b> Настройка рабочих часов и выходных, блокировка отдельных интервалов, защита
+                от пересечений на уровне бизнес-логики и PostgreSQL. Изменения статуса автоматически отправляются
+                клиенту в чат.</li>
+              <li><b>Realtime-чат.</b> GraphQL subscriptions по WebSocket для сообщений, статуса прочтения и индикатора
+                набора; пагинация истории, непрочитанные диалоги и две галочки. SSE обновляет индикатор новых событий в
+                шапке без открытого чата.</li>
+              <li><b>Админ-панель.</b> CRUD каталога процедур, сортировка и видимость на сайте; список клиентских
+                диалогов, собственные подписи клиентов и управление расписанием и записями.</li>
+            </ul>
+            <div class="tags project-tags">
+              <span>Python 3.14</span><span>TypeScript 6</span><span>FastAPI</span><span>Strawberry</span>
+              <span>GraphQL</span><span>WebSocket</span><span>SSE</span><span>graphql-ws</span>
+              <span>SQLAlchemy 2</span><span>Alembic</span><span>asyncpg</span><span>Pydantic 2</span>
+              <span>PostgreSQL</span><span>Next.js 16</span><span>React 19</span><span>App Router</span>
+              <span>graphql-request</span><span>React Hook Form</span><span>Zod</span><span>Tailwind CSS 4</span>
+              <span>shadcn/ui</span><span>Radix UI</span><span>HLS.js</span><span>Docker</span>
+              <span>Vercel</span><span>Railway</span><span>GitLab CI/CD</span><span>SAST</span>
+              <span>uv</span><span>pytest</span><span>Ruff</span><span>Pyright</span>
+              <span>ESLint</span><span>Prettier</span><span>Husky</span><span>Knip</span>
+            </div>
+          </section>
+
         </section>
 
         <aside class="side">
           <section class="panel">
-            <h2 class="section-title"><span>03</span> Навыки</h2>
+            <h2 class="section-title"><span>04</span> Навыки</h2>
 
             <div class="group">
               <h3>Фронтенд</h3>
@@ -592,24 +762,11 @@
           </section>
 
           <section class="panel">
-            <h2 class="section-title"><span>04</span> Проекты</h2>
-            <div class="course">
-              <b>Natalie</b>
-              <span>пет-проект · сайт студии красоты</span>
-            </div>
-            <p class="project-note"><b>Самостоятельно развернул бэкенд на Python и фронт на Next.js.</b> Каталог процедур, регистрация и сессии, чат клиента с администратором. Новые сообщения и «прочитано» уходят GraphQL-подписками по WebSocket только после commit в PostgreSQL. «Печатает» — отдельная подписка. Интерфейс разделён по ролям: клиент видит каталог и свой чат, администратор ведёт чаты, создаёт, правит и удаляет процедуры и переименовывает клиентов.</p>
-            <div class="tags project-tags">
-              <span>Python</span><span>TypeScript</span><span>FastAPI</span><span>Strawberry</span>
-              <span>GraphQL</span><span>WebSocket</span><span>graphql-ws</span><span>SQLAlchemy</span>
-              <span>Alembic</span><span>asyncpg</span><span>Pydantic</span><span>PostgreSQL</span>
-              <span>Next.js</span><span>React</span><span>graphql-request</span><span>React Hook Form</span>
-              <span>Zod</span><span>Tailwind CSS</span><span>shadcn/ui</span><span>pytest</span>
-              <span>Ruff</span><span>Docker</span>
-            </div>
-          </section>
-
-          <section class="panel">
             <h2 class="section-title"><span>05</span> Курсы</h2>
+            <div class="course">
+              <b>Python-разработчик</b>
+              <span>Академия Синергия</span>
+            </div>
             <div class="course">
               <b>Фронтенд-разработчик</b>
               <span>Институт 2035</span>
@@ -632,4 +789,5 @@
     </div>
   </main>
 </body>
+
 </html>

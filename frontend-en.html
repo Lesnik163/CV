@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Frontend Developer — Resume</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap"
+    rel="stylesheet">
   <style>
     :root {
       --bg: #100e0c;
@@ -22,9 +25,13 @@
       --chip: rgba(27, 23, 20, 0.06);
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       margin: 0;
@@ -200,7 +207,9 @@
       font-size: 17px;
     }
 
-    .about p:last-child { margin-bottom: 0; }
+    .about p:last-child {
+      margin-bottom: 0;
+    }
 
     .stack {
       color: var(--copper-deep);
@@ -342,9 +351,13 @@
       border: 1px solid rgba(255, 255, 255, 0.72);
     }
 
-    .group { margin-bottom: 16px; }
+    .group {
+      margin-bottom: 16px;
+    }
 
-    .group:last-child { margin-bottom: 0; }
+    .group:last-child {
+      margin-bottom: 0;
+    }
 
     .group h3 {
       margin: 0 0 8px;
@@ -377,14 +390,73 @@
       line-height: 1.5;
     }
 
-    .project-tags { margin-top: 12px; }
+    .project-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px 10px;
+    }
+
+    .project-head b {
+      display: inline;
+    }
+
+    .course .project-vpn {
+      display: inline-block;
+      margin-top: 0;
+      padding: 4px 8px;
+      border-radius: 999px;
+      color: var(--copper-deep);
+      background: rgba(196, 98, 58, 0.12);
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .project-points {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: #3a342e;
+      font-size: 13px;
+      line-height: 1.48;
+    }
+
+    .project-points li {
+      margin-bottom: 7px;
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    .project-links a {
+      padding: 6px 9px;
+      border-radius: 999px;
+      color: var(--copper-deep);
+      background: rgba(196, 98, 58, 0.1);
+      font-size: 11.5px;
+      font-weight: 800;
+      line-height: 1.25;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .project-tags {
+      margin-top: 12px;
+    }
 
     .course {
       padding: 12px 0;
       border-top: 1px solid var(--line);
     }
 
-    .course:first-of-type { border-top: 0; padding-top: 0; }
+    .course:first-of-type {
+      border-top: 0;
+      padding-top: 0;
+    }
 
     .course b {
       display: block;
@@ -400,9 +472,14 @@
     }
 
     @media (max-width: 900px) {
-      body { padding: 18px 12px 36px; }
+      body {
+        padding: 18px 12px 36px;
+      }
 
-      .sheet { border-radius: 24px; padding: 12px; }
+      .sheet {
+        border-radius: 24px;
+        padding: 12px;
+      }
 
       .hero {
         grid-template-columns: auto minmax(0, 1fr);
@@ -420,15 +497,26 @@
           0 12px 24px rgba(0, 0, 0, 0.32);
       }
 
-      .contacts { grid-column: 1 / -1; }
+      .contacts {
+        grid-column: 1 / -1;
+      }
 
-      .content { padding: 28px 12px 16px; }
+      .content {
+        padding: 28px 12px 16px;
+      }
 
-      .layout { grid-template-columns: 1fr; gap: 28px; }
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
 
-      .side { position: static; }
+      .side {
+        position: static;
+      }
 
-      .period { font-size: 13px; }
+      .period {
+        font-size: 13px;
+      }
     }
 
     @media print {
@@ -437,7 +525,9 @@
         padding: 0;
       }
 
-      body::before { display: none; }
+      body::before {
+        display: none;
+      }
 
       .sheet {
         box-shadow: none;
@@ -445,15 +535,23 @@
         border-radius: 0;
       }
 
-      .side { position: static; }
+      .side {
+        position: static;
+      }
 
-      .hero, .job, .panel, .stats li, .contact {
+      .hero,
+      .job,
+      .panel,
+      .stats li,
+      .contact,
+      .project-vpn {
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
     }
   </style>
 </head>
+
 <body>
   <main class="sheet">
     <header class="hero">
@@ -461,7 +559,8 @@
       <div>
         <p class="eyebrow">Resume</p>
         <h1>Frontend<br>Developer</h1>
-        <p class="lead">Corporate interfaces and server-side logic. The whole product, from the database schema to a complex UI.</p>
+        <p class="lead">Corporate interfaces and server-side logic. The whole product, from the database schema to a
+          complex UI.</p>
         <ul class="stats">
           <li><b>Moscow</b><span>location</span></li>
           <li><b>4 years 5 months</b><span>commercial experience</span></li>
@@ -488,10 +587,14 @@
     <div class="content">
       <section class="about">
         <h2 class="section-title"><span>01</span> About</h2>
-        <p>Frontend developer with more than 4 years of commercial experience. I build complex corporate interfaces and server-side logic.</p>
+        <p>Frontend developer with more than 4 years of commercial experience. I build complex corporate interfaces and
+          server-side logic.</p>
         <p><span class="stack">Stack:</span> React 18, Next.js 14, TypeScript, Node.js, Python, PostgreSQL.</p>
-        <p><span class="stack">Edge:</span> connected an already deployed RAGFlow instance to the product — a backend proxy and a frontend UI — and set up CI/CD and the server (Docker, Ubuntu, Nginx).</p>
-        <p>I own the product end to end, from the database schema to a complex UI with virtualized tables and Kanban boards. Looking for a long-term project where I can use a systematic approach and current engineering practice.</p>
+        <p><span class="stack">Edge:</span> connected an already deployed RAGFlow instance to the product — a backend
+          proxy and a frontend UI — and set up CI/CD and the server (Docker, Ubuntu, Nginx).</p>
+        <p>I own the product end to end, from the database schema to a complex UI with virtualized tables and Kanban
+          boards. Looking for a long-term project where I can use a systematic approach and current engineering
+          practice.</p>
       </section>
 
       <div class="layout">
@@ -507,16 +610,36 @@
               <p class="tenure">1 year</p>
             </div>
             <p class="period">November 2025 — present · Moscow · Middle</p>
-            <p class="job-lead">Building and architecting the corporate ITSM web app Aura on Next.js 14. The product covers incidents, assets, location maps, and an AI assistant.</p>
+            <p class="job-lead">I built and designed the corporate ITSM app Aura on Next.js 14: incidents, assets,
+              location maps, and an AI assistant.</p>
             <ul>
-              <li><b>Frontend architecture.</b> Built an SPA on Next.js 14 with TypeScript, Redux Toolkit (RTK Query), and Material UI plus Tailwind CSS. Set up a modular structure, ESLint, Prettier, and Husky pre-commit hooks.</li>
-              <li><b>Modules.</b> Full request flow: lists, cards, preview, Kanban boards, service and system catalogs, My requests, forms with React Hook Form plus Yup/Valibot. For large data, MUI X Data Grid Premium with virtualization, tables of thousands of rows.</li>
-              <li><b>Maps.</b> Interactive Leaflet map: company sites, incidents and alerts, search and filtering by status (with outages / without).</li>
-              <li><b>API and infrastructure.</b> REST API layer on Node-RED, frontend integration via Axios. Redis cache in Docker for frequent queries, less load on the main database.</li>
-              <li><b>Databases.</b> PostgreSQL schema, tables, B-Tree and unique indexes for CRUD. Database in Docker. Complex MSSQL queries, view refactoring, and indexing.</li>
-              <li><b>AI.</b> Connected RAGFlow to the app: a chat widget and an operator hint UI on the request card. The answer is streamed through the backend, with knowledge-base sources beside it.</li>
-              <li><b>CI/CD and server.</b> Ubuntu infrastructure: Nginx, Docker, GitLab Runner, deploy via GitLab CI/CD. Migrated to Nginx (frontend) → 4 Docker containers (backend) → Nginx (backend) → Node-RED in Docker.</li>
-              <li><b>First-line status model.</b> From the PostgreSQL schema and the Node-RED API to the portal UI. Engineer statuses, 2/2 and 5/2 shift schedules, Aura and Autofac quotas, auto-assignment of Assyst tickets by FIFO and load with SLA in mind, change logs, admin and super-admin permissions. Owned the database, backend, and frontend.</li>
+              <li><b>Frontend architecture.</b> I built an SPA on Next.js 14 with TypeScript, Redux Toolkit (RTK Query),
+                and Material UI together with Tailwind CSS. I split the code into modules and added ESLint, Prettier,
+                and Husky pre-commit hooks.</li>
+              <li><b>Modules.</b> I built the full request flow: lists, cards, preview, Kanban boards, service and
+                system catalogs, My requests, and forms with React Hook Form plus Yup and Valibot. For large tables I
+                added MUI X Data Grid Premium with virtualization.</li>
+              <li><b>Maps.</b> I built an interactive Leaflet map of company sites, incidents, and alerts, with search
+                and filtering by status.</li>
+              <li><b>API and infrastructure.</b> I built a REST API on Node-RED and connected it to the frontend through
+                Axios. I cached frequent queries in Redis in Docker and reduced load on the main database.</li>
+              <li><b>Endpoint speed.</b> For the asset list of about 123,000 records I showed the first 8 cards
+                immediately and built the search index for the whole catalog in a Web Worker. The page opened at once;
+                filtering and search then returned only ids, and I loaded the rows by those ids. I cut the response from
+                9 s to 200–300 ms. For open requests, about 120,000 records, I warmed the backend cache and cut the
+                response from 12 s to 1 s. I refreshed the cache every 20 s so the requests stayed current. I rewrote an
+                old SQL view: moved RichRemarks cleanup for 998 incidents out of the view and onto the backend, and cut
+                the query from 12 s to 1 000 ms.</li>
+              <li><b>Databases.</b> I designed the PostgreSQL schema, tables, and indexes for CRUD and ran the database
+                in Docker. I wrote complex MSSQL queries, rewrote views, and added indexes.</li>
+              <li><b>AI.</b> I connected RAGFlow: a chat widget and operator hints on the request card. The answer
+                streamed through the backend, with knowledge-base sources shown beside it.</li>
+              <li><b>CI/CD and server.</b> I set up the Ubuntu infrastructure: Nginx, Docker, GitLab Runner, and deploy
+                through GitLab CI/CD. I moved production to Nginx, backend containers, Nginx again, and Node-RED in
+                Docker.</li>
+              <li><b>First-line status model.</b> I built it from the PostgreSQL schema and the Node-RED API through to
+                the portal UI: engineer statuses, 2/2 and 5/2 shifts, quotas, auto-assignment of Assyst tickets, change
+                logs, and admin permissions. I owned the database, backend, and frontend.</li>
             </ul>
           </article>
 
@@ -529,24 +652,75 @@
               <p class="tenure">3 years 6 months</p>
             </div>
             <p class="period">June 2022 — November 2025 · Moscow · Middle</p>
-            <p class="job-lead">Supplier account — a high-load multi-service app with Supplier and Moderator roles (ads, promotions, contracts, warehouses, auth), an Admin UI-KIT library, and the Scopes app: tables, filters, search, Redux, and the URL.</p>
+            <p class="job-lead">I built the supplier account: Supplier and Moderator roles, ads, promotions, contracts,
+              warehouses, and auth. I also maintained the Admin UI-KIT library and the Scopes app with tables, filters,
+              search, Redux, and URL state.</p>
             <ul>
-              <li>Landing pages and interfaces from Figma mockups.</li>
-              <li>Built, optimized, and maintained React components.</li>
-              <li>Integration with the BFF and the server over REST API, writing contracts.</li>
-              <li>Redux: reducers, slices, selectors, Redux Toolkit, Redux Query.</li>
-              <li>Routing with React Router Dom, migration from 5 to 6.</li>
-              <li>Form validation with React Hook Form, complex UI including trees and Google reCAPTCHA.</li>
-              <li>Tooling: Webpack, Vite, ESLint. GitLab CI/CD, Docker, GitLab.</li>
-              <li>Migrated tests from Cypress to Playwright, Jest unit tests.</li>
-              <li>Confluence documentation, code review, Agile (Scrum, Kanban), publishing UI components in Storybook.</li>
+              <li>I laid out landing pages and interfaces from Figma mockups.</li>
+              <li>I built, optimized, and maintained React components.</li>
+              <li>I connected the BFF and the server over REST API and wrote the contracts.</li>
+              <li>I kept state in Redux: reducers, slices, selectors, Redux Toolkit, and Redux Query.</li>
+              <li>I set up routing with React Router and migrated the project from version 5 to 6.</li>
+              <li>I built form validation with React Hook Form, including trees and Google reCAPTCHA.</li>
+              <li>I set up Webpack and Vite, and added ESLint, GitLab CI/CD, and Docker.</li>
+              <li>I migrated tests from Cypress to Playwright and wrote Jest unit tests.</li>
+              <li>I kept documentation in Confluence, took part in code review and Agile, and published components in
+                Storybook.</li>
             </ul>
           </article>
+          <section class="panel">
+            <h2 class="section-title"><span>03</span> Personal project</h2>
+            <div class="course">
+              <div class="project-head">
+                <b>Natalie</b>
+                <span class="project-vpn">From Russia, the app is accessed through a VPN</span>
+              </div>
+              <span>full-featured booking service for an independent beauty specialist</span>
+            </div>
+            <div class="project-links">
+              <a href="https://natalie-front.vercel.app/" target="_blank" rel="noopener noreferrer">Live · Vercel ↗</a>
+              <a href="https://gitlab.com/airvaffe/natalie-front" target="_blank" rel="noopener noreferrer">GitLab ·
+                frontend ↗</a>
+              <a href="https://gitlab.com/airvaffeforce/natalie_back" target="_blank" rel="noopener noreferrer">GitLab ·
+                backend ↗</a>
+            </div>
+            <p class="project-note"><b>Independently designed, built, and deployed the complete product:</b> a Next.js
+              16 / React 19 frontend on Vercel, with the Python backend and PostgreSQL on Railway. Set up Docker builds,
+              GitLab CI/CD, SAST, and production HTTP, SSE, and WebSocket communication across both clouds.</p>
+            <ul class="project-points">
+              <li><b>Roles and access.</b> Registration, login, and HttpOnly sessions with separate routes and
+                capabilities for clients and admins. Clients browse the catalog, book services, and manage appointments;
+                the specialist manages procedures, the calendar, requests, and chats.</li>
+              <li><b>Online booking.</b> Available slots are calculated from procedure duration, working hours, blocked
+                periods, and existing bookings. Clients create and cancel requests; admins confirm, reject, or cancel
+                them. Price, name, and duration are preserved as snapshots.</li>
+              <li><b>Admin calendar.</b> Configurable working hours, days off, and time blocks, with overlap protection
+                in business logic and PostgreSQL. Appointment status changes automatically generate client chat
+                messages.</li>
+              <li><b>Real-time chat.</b> GraphQL subscriptions over WebSocket for messages, read receipts, and typing
+                indicators; paginated history, unread conversations, and delivery/read ticks. SSE updates the global
+                unread indicator even when no chat is open.</li>
+              <li><b>Admin panel.</b> Procedure catalog CRUD, ordering and visibility; client conversation list, private
+                client labels, scheduling, and appointment management.</li>
+            </ul>
+            <div class="tags project-tags">
+              <span>Python 3.14</span><span>TypeScript 6</span><span>FastAPI</span><span>Strawberry</span>
+              <span>GraphQL</span><span>WebSocket</span><span>SSE</span><span>graphql-ws</span>
+              <span>SQLAlchemy 2</span><span>Alembic</span><span>asyncpg</span><span>Pydantic 2</span>
+              <span>PostgreSQL</span><span>Next.js 16</span><span>React 19</span><span>App Router</span>
+              <span>graphql-request</span><span>React Hook Form</span><span>Zod</span><span>Tailwind CSS 4</span>
+              <span>shadcn/ui</span><span>Radix UI</span><span>HLS.js</span><span>Docker</span>
+              <span>Vercel</span><span>Railway</span><span>GitLab CI/CD</span><span>SAST</span>
+              <span>uv</span><span>pytest</span><span>Ruff</span><span>Pyright</span>
+              <span>ESLint</span><span>Prettier</span><span>Husky</span><span>Knip</span>
+            </div>
+          </section>
+
         </section>
 
         <aside class="side">
           <section class="panel">
-            <h2 class="section-title"><span>03</span> Skills</h2>
+            <h2 class="section-title"><span>04</span> Skills</h2>
 
             <div class="group">
               <h3>Frontend</h3>
@@ -590,24 +764,11 @@
           </section>
 
           <section class="panel">
-            <h2 class="section-title"><span>04</span> Projects</h2>
-            <div class="course">
-              <b>Natalie</b>
-              <span>personal project · beauty studio website</span>
-            </div>
-            <p class="project-note"><b>Independently stood up the Python backend and the Next.js frontend.</b> Procedure catalog, registration and sessions, and a client chat with an admin. New messages and read receipts go out as GraphQL subscriptions over WebSocket, and only after the PostgreSQL commit. Typing is its own subscription. The interface is split by role: a client sees the catalog and their own chat, an admin runs the chats, creates, edits and deletes procedures, and renames clients.</p>
-            <div class="tags project-tags">
-              <span>Python</span><span>TypeScript</span><span>FastAPI</span><span>Strawberry</span>
-              <span>GraphQL</span><span>WebSocket</span><span>graphql-ws</span><span>SQLAlchemy</span>
-              <span>Alembic</span><span>asyncpg</span><span>Pydantic</span><span>PostgreSQL</span>
-              <span>Next.js</span><span>React</span><span>graphql-request</span><span>React Hook Form</span>
-              <span>Zod</span><span>Tailwind CSS</span><span>shadcn/ui</span><span>pytest</span>
-              <span>Ruff</span><span>Docker</span>
-            </div>
-          </section>
-
-          <section class="panel">
             <h2 class="section-title"><span>05</span> Courses</h2>
+            <div class="course">
+              <b>Python Developer</b>
+              <span>Synergy Academy</span>
+            </div>
             <div class="course">
               <b>Frontend Developer</b>
               <span>University 2035</span>
@@ -630,4 +791,5 @@
     </div>
   </main>
 </body>
+
 </html>
